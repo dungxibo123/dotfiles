@@ -21,7 +21,8 @@ focus_follows_mouse no
 
 #strip_workspace_numbers yes
 # Set mod key
-set                                                                             $mod Mod1
+# set                                                                             $mod Mod4
+set                                                                             $mod Mod1 
 font pango:Noto Sans, Font Awesome 5 Free 9
 font pango:SomeFont 0
 
@@ -44,7 +45,7 @@ bindsym $mod+Return 																					exec alacritty --working-directory "$(x
 bindsym Control+Shift+y 																			exec workspace $ws1 & zen-browser google.com
 bindsym Control+Shift+a 																			exec workspace $ws2 & alacritty --working-directory $(xcwd) --command nvim 
 # Kill focused window with Alt+Q
-bindsym Mod1+q 																								kill
+bindsym $mod+q 																								kill
 # Change focus
 bindsym $mod+h                                                focus left
 bindsym $mod+j                                                focus down
